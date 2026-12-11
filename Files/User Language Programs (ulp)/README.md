@@ -182,6 +182,17 @@ Read the chosen example’s README, configuration and source header before build
 - [update-packages.ulp](update-packages.ulp)
 - [useful-routines.ulp](useful-routines.ulp)
 
+[Project README](https://github.com/DitroniX/Eagle#readme)
+
+## Further information
+
+| Project resources | Community and support |
+| --- | --- |
+| [Code examples](https://github.com/DitroniX/Eagle/tree/main/Files/User%20Language%20Programs%20%28ulp%29) for firmware and sketches | [Discussions](https://github.com/DitroniX/Eagle/discussions) for questions and feedback |
+| [Datasheets and information](https://github.com/DitroniX/Eagle/tree/main/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/Eagle/issues) for bug reports and fixes |
+| [Files and Code Folders](https://ditronix.github.io/repositories.html) for the repository directory | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Code documentation](https://ditronix.github.io/code/Eagle/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
 **Dave Williams · Maidstone, UK**
