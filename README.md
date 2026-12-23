@@ -1,5 +1,11 @@
 # EAGLE (Autodesk - Cadsoft)
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/eagle/) · [Files and documents](https://docs.ditronix.net/code/Eagle/) · [GitHub Wiki](https://github.com/DitroniX/Eagle/wiki) · [Discussions](https://github.com/DitroniX/Eagle/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Welcome
 
 Welcome to my **EAGLE** Repository.
@@ -51,9 +57,6 @@ Run EAGLE in a sand-box Virtual machine, or on a PC with no Internet, or use Fir
 
 ## Other links
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/Eagle/wiki)
-
-[![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/Eagle/discussions)
 
 [![STEM Buy Me A Coffee - Thank you!](https://github.com/DitroniX/DitroniX/blob/main/Files/BuyMeACoffee.png?raw=true)](https://buymeacoffee.com/ditronix)
 
