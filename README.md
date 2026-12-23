@@ -3,7 +3,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/eagle/) · [Files and documents](https://docs.ditronix.net/code/Eagle/) · [GitHub Wiki](https://github.com/DitroniX/Eagle/wiki) · [Discussions](https://github.com/DitroniX/Eagle/discussions)
+[Project overview](https://docs.ditronix.net/projects/eagle/) · [Files and documents](https://docs.ditronix.net/code/Eagle/) · [GitHub Wiki](https://github.com/DitroniX/Eagle/wiki) · [Project updates (GitHub Wiki)](https://github.com/DitroniX/Eagle/wiki/Updates) · [Discussions](https://github.com/DitroniX/Eagle/discussions)
 <!-- /ditronix-guide-links -->
 
 ## Welcome
