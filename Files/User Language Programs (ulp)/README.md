@@ -206,3 +206,13 @@ Electronics engineer, software developer, R&D support, RF engineering, product c
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="layer-sequence-arrowdown.png" alt="layer-sequence-arrowdown" width="180" loading="lazy">](layer-sequence-arrowdown.png)<br>[layer-sequence-arrowdown.png](layer-sequence-arrowdown.png) | [<img src="layer-sequence-arrowup.png" alt="layer-sequence-arrowup" width="180" loading="lazy">](layer-sequence-arrowup.png)<br>[layer-sequence-arrowup.png](layer-sequence-arrowup.png) |  |
+<!-- /ditronix-image-thumbnails -->

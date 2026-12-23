@@ -22,3 +22,17 @@ This folder contains applicable datasheets and design information relating to EA
 ---
 
 DitroniX · STEM technology for the community · Eagle
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="EAGLE%20Premium%20Unlocked.png" alt="EAGLE Premium Unlocked" width="180" loading="lazy">](EAGLE%20Premium%20Unlocked.png)<br>[EAGLE Premium Unlocked.png](EAGLE%20Premium%20Unlocked.png) | [<img src="EAGLE%20Slayed.png" alt="EAGLE Slayed" width="180" loading="lazy">](EAGLE%20Slayed.png)<br>[EAGLE Slayed.png](EAGLE%20Slayed.png) |  |
+<!-- /ditronix-image-thumbnails -->
+
+---
+
+DitroniX Ltd · [ditronix.net](https://ditronix.net)
